@@ -1,0 +1,25 @@
+{
+  "name": "trisquare-labs/laravel-commons",
+  "description": "Common internal functions for laravel in TriSquare",
+  "type": "library",
+  "license": "proprietary",
+  "authors": [
+    {
+      "name": "Kalai",
+      "email": "kalai@trisquare.com.my"
+    }
+  ],
+  "autoload": {
+    "psr-0": {
+      "Commons\\": ""
+    }
+  },
+  "require-dev": {
+    "illuminate/http": "^9.40|^10.0|^11.0|^12.0|^13.0",
+    "illuminate/support": "^9.40|^10.0|^11.0|^12.0|^13.0"
+  },
+  "require": {
+    "spatie/eloquent-sortable": "^5.0",
+    "nesbot/carbon": "^2.62|^3.8"
+  }
+}
